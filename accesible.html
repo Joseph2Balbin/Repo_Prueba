@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantalla 3 — Postulación accesible | Conecta Empleo</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="accesible">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="dot" aria-hidden="true">C</span> Conecta Empleo</a>
+  <nav class="segnav" aria-label="Segmentos">
+    <a href="estudiantes.html">Estudiantes</a>
+    <a href="profesionales.html">Profesionales</a>
+    <a href="accesible.html" aria-current="page">Accesible</a>
+  </nav>
+</header>
+
+<div class="a11ybar" role="toolbar" aria-label="Opciones de accesibilidad">
+  <button class="btn" id="font-down" type="button" aria-label="Reducir tamaño de letra">A−</button>
+  <button class="btn" id="font-up" type="button" aria-label="Aumentar tamaño de letra">A+</button>
+  <button class="btn" id="contrast" type="button" aria-pressed="false">Alto contraste</button>
+  <button class="btn" id="speak" type="button">🔊 Leer en voz alta</button>
+</div>
+
+<main id="main" class="narrow">
+  <p class="eyebrow">Retomaste tu postulación · Guardamos tu avance automáticamente</p>
+  <h1 id="h-title">Asistente Administrativo — Comercial Andina</h1>
+
+  <ol class="steps" aria-label="Pasos de la postulación" id="steps">
+    <li class="done">1 Datos ✓</li><li class="now" aria-current="step">2 Experiencia</li><li>3 Documentos</li><li>4 Revisar y enviar</li>
+  </ol>
+  <p class="note" id="step-label"><strong>Paso 2 de 4</strong></p>
+
+  <form class="card bigform" id="form" novalidate>
+    <!-- Paso 1 -->
+    <section data-step="1" hidden>
+      <h2>Tus datos</h2>
+      <label for="nombre">Nombre completo</label>
+      <input type="text" id="nombre" value="Rosa Mendoza Ríos" autocomplete="name">
+      <label for="correo">Correo electrónico</label>
+      <input type="email" id="correo" value="rosa.mendoza@correo.pe" autocomplete="email">
+    </section>
+
+    <!-- Paso 2 -->
+    <section data-step="2">
+      <h2>Cuéntanos tu experiencia</h2>
+      <label for="puesto">Último puesto de trabajo</label>
+      <div class="row">
+        <input type="text" id="puesto" class="grow" placeholder="Escribe o usa el micrófono" aria-describedby="voice-status">
+        <button class="btn btn-primary mic" id="mic" type="button" aria-pressed="false" aria-label="Dictar con la voz">🎤 Dictar</button>
+      </div>
+      <p class="voice-status" id="voice-status" role="status" aria-live="polite"></p>
+      <div class="voice-confirm" id="voice-confirm" hidden>
+        <button class="btn btn-primary" id="v-ok" type="button">Sí, es correcto</button>
+        <button class="btn" id="v-fix" type="button">Corregir con el teclado</button>
+        <button class="btn" id="v-again" type="button">Repetir</button>
+      </div>
+      <p class="note">Asistente de voz: función simulada. Nada se guarda sin que tú lo confirmes. Puedes apagarlo cuando quieras.</p>
+
+      <label for="anios">Años de experiencia</label>
+      <select id="anios"><option value="">Elige una opción</option><option>Menos de 1 año</option><option>1 a 3 años</option><option>4 a 7 años</option><option>Más de 7 años</option></select>
+
+      <details>
+        <summary>¿Qué significa “postulación”?</summary>
+        <p>Es enviar tus datos a una empresa para que te considere para un puesto. No es un compromiso: puedes retirarte cuando quieras.</p>
+      </details>
+    </section>
+
+    <!-- Paso 3 -->
+    <section data-step="3" hidden>
+      <h2>Tus documentos</h2>
+      <label for="cv">Currículum</label>
+      <select id="cv"><option>Usar el CV guardado en mi perfil (CV_Rosa_2026.pdf)</option><option>Subir uno nuevo</option></select>
+      <p class="note">Solo se comparte con Comercial Andina.</p>
+    </section>
+
+    <!-- Paso 4 -->
+    <section data-step="4" hidden>
+      <h2>Revisa antes de enviar</h2>
+      <ul class="summary">
+        <li><span>Nombre</span><strong id="r-nombre"></strong></li>
+        <li><span>Último puesto</span><strong id="r-puesto"></strong></li>
+        <li><span>Experiencia</span><strong id="r-anios"></strong></li>
+        <li><span>Currículum</span><strong id="r-cv"></strong></li>
+      </ul>
+      <label class="check" for="consent" style="margin-top:1rem"><input type="checkbox" id="consent"> Autorizo compartir estos datos solo con Comercial Andina.</label>
+    </section>
+
+    <div id="msg" role="alert"></div>
+
+    <details class="privacy" open>
+      <summary>🔒 ¿Quién verá mis datos?</summary>
+      <p>Solo las empresas a las que tú postules. No vendemos tus datos. Puedes ver, corregir o borrar tu información cuando quieras en “Mi privacidad”.</p>
+    </details>
+
+    <div class="nav-btns" id="nav-btns">
+      <button class="btn" id="back" type="button">← Atrás</button>
+      <button class="btn btn-primary" id="next" type="button">Siguiente →</button>
+    </div>
+  </form>
+
+  <section class="card" id="done" hidden aria-live="polite">
+    <h2>✓ Postulación enviada</h2>
+    <p>Número de seguimiento: <strong>CE-0452</strong>. Te avisaremos por correo cada vez que cambie el estado.</p>
+    <ol class="timeline" aria-label="Estado de tu postulación">
+      <li class="on">✓ Recibida · hoy</li><li>En revisión</li><li>Entrevista</li><li>Resultado</li>
+    </ol>
+    <a class="btn btn-primary" href="index.html">Volver al inicio</a>
+  </section>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js" defer></script>
+</body>
+</html>

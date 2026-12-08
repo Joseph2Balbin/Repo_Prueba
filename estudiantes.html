@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantalla 1 — Estudiantes y egresados | Conecta Empleo</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="estudiantes">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="dot" aria-hidden="true">C</span> Conecta Empleo</a>
+  <nav class="segnav" aria-label="Segmentos">
+    <a href="estudiantes.html" aria-current="page">Estudiantes</a>
+    <a href="profesionales.html">Profesionales</a>
+    <a href="accesible.html">Accesible</a>
+  </nav>
+</header>
+
+<main id="main" class="phone">
+  <section id="inicio" aria-labelledby="h-hola">
+    <p class="eyebrow">Hola, Camila · Egresada de Administración</p>
+    <h1 id="h-hola">Tu camino hacia tu primer empleo</h1>
+    <form class="search" role="search" id="buscar" aria-label="Buscar oportunidades">
+      <label class="sr-only" for="q">Buscar empleos, cursos o mentorías</label>
+      <input type="text" id="q" placeholder="Buscar empleos, cursos o mentorías">
+      <button class="btn btn-primary" type="submit">Buscar</button>
+    </form>
+  </section>
+
+  <article class="card route" id="route" aria-labelledby="h-ruta" style="margin-top:1rem">
+    <span class="badge-ai">Sugerido por IA</span>
+    <h2 id="h-ruta">Ruta: Analista de datos junior</h2>
+    <div class="progress" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100" aria-label="Avance de tu ruta"><span style="width:40%"></span></div>
+    <p class="note">Avance 40 % · 2 de 5 competencias</p>
+    <ul class="skills" aria-label="Competencias de la ruta">
+      <li class="have">✓ Excel</li>
+      <li class="have">✓ SQL básico</li>
+      <li>○ Power BI</li>
+      <li>○ Estadística</li>
+      <li>○ Inglés técnico</li>
+    </ul>
+    <button class="btn btn-ghost" id="why" aria-expanded="false" aria-controls="why-text" type="button">¿Por qué me lo recomiendan?</button>
+    <p class="why" id="why-text" hidden>Porque tu carrera y tus cursos de Excel y SQL coinciden con el 70 % de lo que piden las ofertas de “analista junior”. Te falta Power BI para llegar al 100 %. Tú decides si lo sigues.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#guardados">Ver cursos de Power BI</a>
+      <button class="btn btn-ghost" id="dismiss" type="button">No me interesa</button>
+      <button class="btn btn-ghost" id="goals" type="button">Editar mis metas</button>
+    </div>
+    <p class="note" style="margin-top:.5rem">Función de IA simulada: no usa servicios externos.</p>
+  </article>
+
+  <section id="guardados" aria-labelledby="h-guard">
+    <h2 id="h-guard">Guardados</h2>
+    <label class="switch" for="remind"><input type="checkbox" id="remind" checked> Recordarme 2 días antes del cierre</label>
+    <ul class="jobs">
+      <li class="card job">
+        <h3>Asistente de Operaciones</h3>
+        <button class="bm" aria-pressed="true" aria-label="Quitar de guardados: Asistente de Operaciones" data-title="Asistente de Operaciones" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+        <p class="note" style="margin:0">Logística Andina · Lima · Híbrido</p>
+        <div class="meta"><span class="chip warn">⏰ Cierra en 2 días</span><a class="btn btn-primary" href="accesible.html">Postular</a></div>
+      </li>
+      <li class="card job">
+        <h3>Practicante de Marketing Digital</h3>
+        <button class="bm" aria-pressed="true" aria-label="Quitar de guardados: Practicante de Marketing Digital" data-title="Practicante de Marketing Digital" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+        <p class="note" style="margin:0">Café Altura · Lima · Presencial</p>
+        <div class="meta"><span class="chip">Cierra en 9 días</span><a class="btn" href="accesible.html">Postular</a></div>
+      </li>
+      <li class="card job">
+        <h3>Programa Trainee de Finanzas</h3>
+        <button class="bm" aria-pressed="false" aria-label="Guardar: Programa Trainee de Finanzas" data-title="Programa Trainee de Finanzas" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+        <p class="note" style="margin:0">Banco Horizonte · Lima · Híbrido</p>
+        <div class="meta"><span class="chip">Cierra en 15 días</span><a class="btn" href="accesible.html">Postular</a></div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card" id="perfil" aria-labelledby="h-perfil">
+    <h2 id="h-perfil">Postula en 3 pasos con tu perfil</h2>
+    <p class="note">Perfil completo al 85 %. Autocompletamos tus datos para que no los escribas otra vez.</p>
+    <div class="progress" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Perfil completo"><span style="width:85%"></span></div>
+    <div class="actions"><a class="btn btn-primary" href="accesible.html">Completar mi perfil</a></div>
+  </section>
+</main>
+
+<nav class="bottomnav" aria-label="Navegación principal">
+  <a href="#inicio" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Inicio</a>
+  <a href="#buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg>Buscar</a>
+  <a href="#guardados"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Guardados</a>
+  <a href="#perfil"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>Perfil</a>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js" defer></script>
+</body>
+</html>

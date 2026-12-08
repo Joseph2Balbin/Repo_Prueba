@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantalla 2 — Profesionales | Conecta Empleo</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="profesionales">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="dot" aria-hidden="true">C</span> Conecta Empleo</a>
+  <nav class="segnav" aria-label="Segmentos">
+    <a href="estudiantes.html">Estudiantes</a>
+    <a href="profesionales.html" aria-current="page">Profesionales</a>
+    <a href="accesible.html">Accesible</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+  <nav class="crumbs" aria-label="Migas de pan"><a href="index.html">Inicio</a> › Comparador de oportunidades</nav>
+  <h1>Compara oportunidades y decide con datos</h1>
+  <p class="note">Marta Quispe · 8 años en Banca · Quiere explorar otros sectores</p>
+
+  <div class="layout">
+    <aside class="card" aria-labelledby="h-crit">
+      <h2 id="h-crit">Tu criterio</h2>
+      <details open>
+        <summary>Sector</summary>
+        <label for="sec-actual">Sector actual</label>
+        <select id="sec-actual"><option>Banca</option><option>Seguros</option></select>
+        <label for="sec-obj">Sector que exploro</label>
+        <select id="sec-obj"><option>Fintech</option><option>Consultoría</option><option>Educación</option></select>
+      </details>
+      <details open>
+        <summary>¿Qué pesa más para ti?</summary>
+        <p class="note">La IA ajusta el % de compatibilidad con tus prioridades (1 = poco, 5 = mucho).</p>
+        <div class="weight"><label for="w-sal">Remuneración: <output id="o-sal">3</output></label><input type="range" id="w-sal" min="1" max="5" value="3"></div>
+        <div class="weight"><label for="w-mod">Modalidad: <output id="o-mod">3</output></label><input type="range" id="w-mod" min="1" max="5" value="3"></div>
+        <div class="weight"><label for="w-gro">Crecimiento: <output id="o-gro">3</output></label><input type="range" id="w-gro" min="1" max="5" value="3"></div>
+        <button class="btn btn-ghost" id="reset" type="button">Restablecer criterios</button>
+      </details>
+    </aside>
+
+    <section aria-labelledby="h-comp">
+      <div class="ai-box">
+        <span class="badge-ai">Sugerido por IA</span>
+        <h2 id="h-comp" style="margin-top:.4rem">Sectores compatibles con tus habilidades</h2>
+        <div class="chips">
+          <span class="chip">Fintech 82 %</span><span class="chip">Consultoría 76 %</span><span class="chip">Educación 61 %</span>
+        </div>
+        <button class="btn btn-ghost" id="why" aria-expanded="false" aria-controls="why-text" type="button">¿Por qué estos sectores?</button>
+        <p id="why-text" hidden>Tus habilidades de análisis de riesgo, Excel avanzado y gestión de clientes se usan también en Fintech y Consultoría. En Educación coinciden menos. La IA solo sugiere: tú decides. Simulación sin servicios externos.</p>
+      </div>
+
+      <div class="tablewrap">
+        <table class="compare">
+          <caption>Comparación de 3 oportunidades</caption>
+          <thead>
+            <tr><th scope="col">Criterio</th><th scope="col" id="ofA">A · Analista de Riesgos</th><th scope="col" id="ofB">B · Product Analyst</th><th scope="col" id="ofC">C · Consultor de Procesos</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Empresa</th><td>Fintech Nova</td><td>Banco Andino Digital</td><td>Consultora Pacífico</td></tr>
+            <tr><th scope="row">Compatibilidad (IA)</th>
+              <td><span class="score" data-offer="A">—</span></td><td><span class="score" data-offer="B">—</span></td><td><span class="score" data-offer="C">—</span></td></tr>
+            <tr><th scope="row">Remuneración</th><td>S/ 6,500</td><td>S/ 7,200</td><td>S/ 5,800</td></tr>
+            <tr><th scope="row">Modalidad</th><td>Híbrido</td><td>Remoto</td><td>Presencial</td></tr>
+            <tr><th scope="row">Ubicación</th><td>Miraflores</td><td>Todo el Perú</td><td>San Isidro</td></tr>
+            <tr><th scope="row">Beneficios</th><td>EPS, bono anual</td><td>Seguro, capacitación</td><td>Bono, horario flexible</td></tr>
+            <tr><th scope="row">Crecimiento</th><td>Alto · líder en 18 meses</td><td>Medio</td><td>Alto · gerencia en 3 años</td></tr>
+            <tr><th scope="row">Requisitos indispensables</th>
+              <td>✓ Cumples 6 de 6</td>
+              <td><span class="req-miss">✗ Cumples 5 de 6</span><br><span class="note">Falta: Certificación Scrum</span></td>
+              <td>✓ Cumples 5 de 5</td></tr>
+            <tr><th scope="row">Acción</th>
+              <td><button class="btn btn-primary apply" data-offer="A" type="button">Postular</button></td>
+              <td><button class="btn btn-primary apply" data-offer="B" type="button">Postular</button></td>
+              <td><button class="btn btn-primary apply" data-offer="C" type="button">Postular</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="alert" id="gap" role="alert" hidden>
+        <strong>Antes de postular:</strong> te falta 1 requisito indispensable (Certificación Scrum).
+        <div class="actions"><a class="btn" href="estudiantes.html">Ver cómo obtenerla</a><button class="btn btn-ghost" id="go-anyway" type="button">Postular de todos modos</button><button class="btn btn-ghost" id="gap-close" type="button">Cancelar</button></div>
+      </div>
+    </section>
+  </div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js" defer></script>
+</body>
+</html>
